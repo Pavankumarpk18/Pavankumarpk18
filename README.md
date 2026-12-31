@@ -3,7 +3,7 @@
 - 🌱 I’m currently learning Transformers and RAG Systems
 - 💞️ I’m looking to collaborate on Data science, Machine Learning and Generative AI
 - 📫 How to reach me through my gmail (tpavankumar315@gmail.com)
-- 😄 Pronouns: Mr.
+
 
 
 <!---
